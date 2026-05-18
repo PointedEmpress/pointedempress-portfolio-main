@@ -1,0 +1,231 @@
+﻿/* This is a comment in CSS*/
+
+body {
+    font-family:'Garamond', Times, serif;
+    font-size: 1.5rem;
+    margin: 0;
+    background-color: #f4f4f8;
+    color: #333;
+    background-image: url("videos/space_diamonds.gif");
+    background-size: cover;
+    background-position: center;
+}
+
+header {
+    background-color: #511356;
+    color: white;
+    font-size: 1.25rem;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+    text-shadow:0 0 3px #7c0404, 0 0 5px #0b0beb;
+} 
+
+nav li {
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    text-decoration-style: double;
+    text-decoration-thickness: 1px;
+}
+
+button {
+    background-color: #8a50a8;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #6e3f86;
+}
+
+.active-btn {
+    background-color: #c300ff;
+    color: white;
+}
+
+#greetBtn {
+    display: inline-block;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+#message {
+    text-align: center;
+    font-weight: bold;
+    opacity: 1;
+    transition: opacity 0.4s ease;
+    min-height: 24px;
+}
+
+.show-message {
+    opacity: 1;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+section {
+    background: rgba(160, 106, 204, 0.75);
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 8px;
+    color: black;
+}
+
+.accordion-btn {
+    width: 50%;
+    margin-top: 10px;
+}
+
+table {
+    width: 50%;
+    height: auto;
+    background-color:#511356;
+    border-style: solid;
+    border-width: 3px;
+    border-radius: 8px;
+    border-color:#511356;
+    outline-style: outset;
+    outline-color:#8a50a8;
+    outline-width: 3px;
+    margin: 15px 0;
+}
+
+th {
+    background-color:#d8b7e9;
+    padding: 2px 4px;
+    border-bottom:#333 solid 1px;
+    border-right:#333 solid 1px;
+    border-left:#333 solid 1px;
+    border-radius: 8px;
+}
+
+td {
+    background-color:#dccce4;
+    border-style: solid;
+    border-color: #ad6cad;
+    border-width: 1px;
+    border-radius: 8px;
+    text-align: center;
+    width: auto;    
+}
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease;
+}
+
+.accordion-content.open {
+    max-height: 300px;
+}
+
+aside{
+    background: #d8b7e9;
+    padding: 15px;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+.project-card {
+    background: white;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.project-status {
+    margin: 8px 0;
+    font-style: italic;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.tags {
+    margin-top: 10px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.tag {
+    background: #d8b7e9;
+    padding: 4px 8px;
+    border-radius: 999px;
+    font-size: 0.9rem;
+}
+
+.back-to-top {
+    display: inline-block;
+    margin: 10px 0 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.embed-note {
+    margin-bottom: 12px;
+}
+
+.stream-embed {
+    width: 70%;
+    min-height: 420px;
+    border: 0;
+    border-radius: 8px;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.08);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.pulse {
+    animation: pulse 0.35s ease;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #ddd;
+    margin-top: 20px;
+}
