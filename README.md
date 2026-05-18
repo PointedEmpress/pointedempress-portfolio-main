@@ -17,7 +17,15 @@ Building strong semantic HTML structure across all pages before deeper styling a
 - CSS3
 - JavaScript
 
+## Operating Systems
+- Windows 11
+- MacOS Sequoia
+
 ## In Progress
 - Standardizing page structure
 - Strengthening HTML foundations
 - Preparing for future React integration
+
+## Learning Tools & Courses
+- IBM Full Stack Software Engineer through Coursera
+- W3 Schools *"plus" paid program*
